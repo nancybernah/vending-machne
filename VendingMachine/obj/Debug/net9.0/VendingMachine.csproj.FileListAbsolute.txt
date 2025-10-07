@@ -1,0 +1,14 @@
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\bin\Debug\net9.0\VendingMachine.exe
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\bin\Debug\net9.0\VendingMachine.deps.json
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\bin\Debug\net9.0\VendingMachine.runtimeconfig.json
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\bin\Debug\net9.0\VendingMachine.dll
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\bin\Debug\net9.0\VendingMachine.pdb
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\obj\Debug\net9.0\VendingMachine.GeneratedMSBuildEditorConfig.editorconfig
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\obj\Debug\net9.0\VendingMachine.AssemblyInfoInputs.cache
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\obj\Debug\net9.0\VendingMachine.AssemblyInfo.cs
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\obj\Debug\net9.0\VendingMachine.csproj.CoreCompileInputs.cache
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\obj\Debug\net9.0\VendingMachine.dll
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\obj\Debug\net9.0\refint\VendingMachine.dll
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\obj\Debug\net9.0\VendingMachine.pdb
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\obj\Debug\net9.0\VendingMachine.genruntimeconfig.cache
+C:\csc180\SMU\SPR2025-CSC180\VendingMachine\obj\Debug\net9.0\ref\VendingMachine.dll
